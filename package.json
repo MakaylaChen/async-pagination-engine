@@ -1,5 +1,6 @@
 {
-  "name": "cursor-window",
+  "name": "async-pagination-engine",
+  "description": "异步分页加载工具。搜索词切换后忽略旧结果，合并重复的加载请求，翻页失败时保留已有列表。用 TypeScript 实现，无运行时依赖。",
   "private": true,
   "type": "module",
   "engines": {
